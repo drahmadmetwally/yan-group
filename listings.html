@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1B2A4A">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="./icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="يان جروب">
+<title>يان جروب للعقارات — عقارات معروضة</title>
+<meta name="description" content="عقارات للبيع والإيجار من يان جروب للعقارات: شقق وفلل ومكاتب ومحلات، مع إمكانية الاستفسار عن أي عقار.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://yan-admin.vercel.app" crossorigin>
+<link rel="preload" href="./cairo-SLXVc1nY6HkvangtZmpQdkhzfH5lkSscQyyS8p4_RHH1.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* arabic */
+@font-face {
+  font-family: 'Cairo';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(./cairo-SLXVc1nY6HkvangtZmpQdkhzfH5lkSscQyyS8p4_RHH1.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cairo';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(./cairo-SLXVc1nY6HkvangtZmpQdkhzfH5lkSscSCyS8p4_RHH1.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cairo';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(./cairo-SLXVc1nY6HkvangtZmpQdkhzfH5lkSscRiyS8p4_RA.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* arabic */
+@font-face {
+  font-family: 'Cairo';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(./cairo-SLXVc1nY6HkvangtZmpQdkhzfH5lkSscQyyS8p4_RHH1.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cairo';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(./cairo-SLXVc1nY6HkvangtZmpQdkhzfH5lkSscSCyS8p4_RHH1.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cairo';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(./cairo-SLXVc1nY6HkvangtZmpQdkhzfH5lkSscRiyS8p4_RA.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* arabic */
+@font-face {
+  font-family: 'Cairo';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(./cairo-SLXVc1nY6HkvangtZmpQdkhzfH5lkSscQyyS8p4_RHH1.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cairo';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(./cairo-SLXVc1nY6HkvangtZmpQdkhzfH5lkSscSCyS8p4_RHH1.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cairo';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(./cairo-SLXVc1nY6HkvangtZmpQdkhzfH5lkSscRiyS8p4_RA.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* arabic */
+@font-face {
+  font-family: 'Cairo';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(./cairo-SLXVc1nY6HkvangtZmpQdkhzfH5lkSscQyyS8p4_RHH1.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cairo';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(./cairo-SLXVc1nY6HkvangtZmpQdkhzfH5lkSscSCyS8p4_RHH1.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cairo';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(./cairo-SLXVc1nY6HkvangtZmpQdkhzfH5lkSscRiyS8p4_RA.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+</style>
+<style>
+:root{--navy:#1B2A4A;--gold:#E8A33D;--bg:#F7F5F0;--line:#ECE8DF;--mut:#7A8296;--soft:#FDF3E1}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Cairo',sans-serif;background:var(--bg);color:#26304A;line-height:1.7}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header{padding:16px 0;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);margin-bottom:22px}
+header img{width:44px;height:44px}
+header b{font-size:21px;font-weight:800;color:var(--navy)}
+header b span{color:var(--gold)}
+header .back{margin-inline-start:auto;font-size:14px;color:var(--navy);text-decoration:none;border:1px solid var(--line);background:#fff;padding:7px 14px;border-radius:10px}
+h1{font-size:clamp(24px,4vw,34px);font-weight:800;color:var(--navy);margin-bottom:8px}
+.sub{color:var(--mut);font-size:15px;margin-bottom:16px}
+.marker{background:var(--soft);border:1px solid #F0DDB8;border-radius:12px;padding:11px 14px;font-size:13.5px;color:#8a5b12;margin-bottom:22px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.chip{background:#fff;border:1px solid var(--line);color:var(--navy);border-radius:999px;padding:7px 16px;font-size:14px;font-family:inherit;cursor:pointer}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-bottom:34px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.ph{background:var(--soft);height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:#b98a3d;font-size:12px}
+.card .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:15.5px;font-weight:700;color:var(--navy);line-height:1.5}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--mut)}
+.tag{background:#F1F3F8;color:#4a5470;border-radius:6px;padding:2px 8px;font-size:11.5px}
+.tag.demo{background:var(--soft);color:#8a5b12}
+.price{font-size:19px;font-weight:800;color:var(--navy)}
+.price small{font-size:12px;font-weight:400;color:var(--mut)}
+.note{font-size:13px;color:#5b6274;flex:1}
+.btn{background:var(--navy);color:#fff;border:0;border-radius:11px;padding:10px 14px;font-size:14px;font-family:inherit;font-weight:700;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--navy);border:1px solid var(--line)}
+.form-box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:26px}
+.form-box h2{font-size:19px;color:var(--navy);margin-bottom:6px}
+.form-box p.hint{font-size:13.5px;color:var(--mut);margin-bottom:14px}
+label{display:block;font-size:13.5px;color:#3b4460;margin-bottom:10px}
+input,textarea{width:100%;font-family:inherit;font-size:15px;padding:11px 13px;border:1px solid #dcd8cf;border-radius:11px;background:#fff;color:var(--navy);margin-top:4px}
+input:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(232,163,61,.18)}
+.hp{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;opacity:0}
+.msg{font-size:14px;margin-top:10px}
+.msg.ok{color:#1e7a4d}
+.msg.err{color:#b23b2e}
+.contact{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:30px}
+.contact a.tel{display:inline-block;font-size:20px;font-weight:800;color:var(--navy);text-decoration:none;direction:ltr}
+footer{border-top:1px solid var(--line);padding:18px 0 40px;font-size:13px;color:var(--mut);display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between}
+footer a{color:var(--navy);text-decoration:none}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.ph{height:130px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="logo.png" alt="Yan group">
+    <b>Yan <span>group</span> <small style="font-size:.55em;font-weight:400">للعقارات</small></b>
+    <a class="back" href="./">الرئيسية</a>
+  </header>
+
+  <h1>العقارات المعروضة</h1>
+  <p class="sub">شقق وفلل ومكاتب ومحلات للبيع والإيجار. اختار عقار وابعت استفسارك، وهنكلمك.</p>
+  <div class="marker">بيانات توضيحية — العقارات دي أمثلة لحد ما تتضاف عقارات المكتب الحقيقية</div>
+
+  <div class="chips" id="chips">
+    <button class="chip on" data-k="الكل">الكل</button>
+    <button class="chip" data-k="بيع">للبيع</button>
+    <button class="chip" data-k="إيجار">للإيجار</button>
+  </div>
+
+  <div class="grid" id="grid" aria-busy="true"><article class="card sk"><div class="ph sk-ph"></div><div class="body"><div class="sk-line"></div><div class="sk-line short"></div><div class="sk-line"></div></div></article><article class="card sk"><div class="ph sk-ph"></div><div class="body"><div class="sk-line"></div><div class="sk-line short"></div><div class="sk-line"></div></div></article><article class="card sk"><div class="ph sk-ph"></div><div class="body"><div class="sk-line"></div><div class="sk-line short"></div><div class="sk-line"></div></div></article><article class="card sk"><div class="ph sk-ph"></div><div class="body"><div class="sk-line"></div><div class="sk-line short"></div><div class="sk-line"></div></div></article></div>
+
+  <div class="form-box" id="ask">
+    <h2>استفسار عن عقار</h2>
+    <p class="hint">اكتب اسمك ورقمك، وقولنا على العقار اللي يهمك. بنكلمك على نفس الرقم.</p>
+    <form id="f-enq">
+      <label>الاسم<input name="name" required minlength="2" autocomplete="name"></label>
+      <label>رقم التليفون<input name="phone" required inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx"></label>
+      <label>استفسارك<textarea name="message" rows="3" placeholder="مثال: عايز أعرف تفاصيل أكتر أو أشوف العقار"></textarea></label>
+      <input type="hidden" name="listing" id="listing-ref" value="">
+      <div class="hp" aria-hidden="true"><label>سيب الخانة دي فاضية<input name="hp" tabindex="-1" autocomplete="off" aria-hidden="true"></label></div>
+      <button class="btn" type="submit">ابعت الاستفسار</button>
+      <p class="msg" id="enq-msg" hidden></p>
+    </form>
+  </div>
+
+  <div class="contact">
+    <b style="color:var(--navy)">تحب تكلمنا؟</b>
+    <p class="sub" style="margin:6px 0 10px">اتصل بينا في مواعيد العمل، أو ابعت استفسار من الفورم فوق وهنرجعلك.</p>
+    <a class="tel" href="tel:+201142636398">011 4263 6398</a>
+  </div>
+
+  <footer>
+    <span>يان جروب للعقارات</span>
+    <a href="./">الرئيسية</a>
+    <a href="./">قيّم عقارك مجانًا</a>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var KEY='yan.src';
+  function q(n){try{return new URLSearchParams(location.search).get(n)||''}catch(e){return ''}}
+  var inc=q('src')||q('utm_source')||q('ref');
+  if(inc){try{localStorage.setItem(KEY,inc.slice(0,40))}catch(e){}}
+  window.yanSource=function(){
+    var s='';try{s=localStorage.getItem(KEY)||''}catch(e){}
+    if(!s){try{var r=document.referrer;if(r&&r.indexOf(location.hostname)<0)s=new URL(r).hostname}catch(e){}}
+    return s||'direct';
+  };
+})();
+</script>
+<script>
+(function(){
+  var API='https://yan-admin.vercel.app/api/public-listings';
+  var ENQ='https://yan-admin.vercel.app/api/public-enquiry';
+  var all=[], kind='الكل';
+  var $=function(s){return document.querySelector(s)};
+  var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]})};
+  var money=function(n){try{return Number(n).toLocaleString('en-US')}catch(e){return n}};
+  function ph(){return '<div class="ph"><svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#c99a4e" stroke-width="1.4"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V21h13V9.5"/><path d="M10 21v-5.5h4V21"/></svg><span>صورة توضيحية</span></div>'}
+  function card(l){
+    return '<article class="card">'+ph()+
+      '<div class="body"><h3>'+esc(l.title)+'</h3>'+
+      '<div class="row"><span class="tag">'+esc(l.kind)+'</span><span class="tag">'+esc(l.area||'—')+'</span><span class="tag demo">بيانات توضيحية</span></div>'+
+      '<div class="price">'+(l.price?('<span dir="ltr">'+money(l.price)+'</span> <small>جنيه'+(l.kind==='إيجار'?' / شهر':'')+'</small>'):'على الطلب')+'</div>'+
+      '<p class="note">'+esc(l.note||'')+'</p>'+
+      '<button class="btn ghost" data-ask="'+esc(l.id)+'" data-title="'+esc(l.title)+'">اسأل عن العقار</button></div></article>';
+  }
+  function render(){
+    var list=all.filter(function(l){return kind==='الكل'||l.kind===kind});
+    var g=$('#grid');
+    g.innerHTML=list.length?list.map(card).join(''):'<p class="sub">مفيش عقارات معروضة في القسم ده دلوقتي.</p>';
+    Array.prototype.forEach.call(g.querySelectorAll('[data-ask]'),function(b){
+      b.addEventListener('click',function(){
+        $('#listing-ref').value=b.getAttribute('data-title');
+        var m=$('#enq-msg'); m.hidden=true;
+        $('#ask').scrollIntoView({behavior:'smooth',block:'start'});
+        setTimeout(function(){document.querySelector('#f-enq input[name=name]').focus()},400);
+      });
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('#chips .chip'),function(c){
+    c.addEventListener('click',function(){
+      kind=c.getAttribute('data-k');
+      document.querySelectorAll('#chips .chip').forEach(function(x){x.classList.remove('on')});
+      c.classList.add('on'); render();
+    });
+  });
+  var CACHE_KEY='yan.listings.v1';
+  function note(txt){
+    var n=document.getElementById('cache-note');
+    if(!n){ n=document.createElement('div'); n.id='cache-note'; n.className='cache-note';
+      var g=$('#grid'); g.parentNode.insertBefore(n,g); }
+    n.textContent=txt||''; n.hidden=!txt;
+  }
+  function when(ts){
+    if(!ts) return '';
+    var d=Math.floor((Date.now()-ts)/60000);
+    if(d<1) return 'من دقيقة';
+    if(d<60) return 'من ' + d + ' دقيقة';
+    var h=Math.floor(d/60);
+    if(h<24) return 'من ' + h + ' ساعة';
+    return 'من ' + Math.floor(h/24) + ' يوم';
+  }
+  var cached=null;
+  try{ cached=JSON.parse(localStorage.getItem(CACHE_KEY)||'null'); }catch(e){}
+  if(cached && cached.items && cached.items.length){
+    all=cached.items; render();
+    note('عرض محفوظ من آخر زيارة (' + when(cached.t) + ') — بنحدّثه دلوقتي.');
+  }
+  fetch(API,{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){
+    all=(j.listings||[]);
+    try{ localStorage.setItem(CACHE_KEY, JSON.stringify({t:Date.now(), items:all})); }catch(e){}
+    note('');
+    var g=$('#grid'); if(g) g.removeAttribute('aria-busy');
+    render();
+  }).catch(function(){
+    var g=$('#grid'); if(g) g.removeAttribute('aria-busy');
+    if(!all.length){
+      g.innerHTML='<p class="sub">مش قادرين نحمّل العقارات دلوقتي. جرّب تحديث الصفحة.</p>';
+    } else {
+      note('مش قادرين نحدّث دلوقتي — دي آخر قايمة معروضة عندك (' + when(cached && cached.t) + ').');
+    }
+  });
+
+  $('#f-enq').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var f=ev.target, m=$('#enq-msg');
+    var listingRef=f.listing.value.trim()||'استفسار عام (من غير عقار محدد)';
+    var src=(window.yanSource?window.yanSource():'direct');
+    if(src!=='direct'){listingRef=listingRef+' · عبر '+src;}
+    var body={name:f.name.value.trim(),phone:f.phone.value.trim(),message:f.message.value.trim(),listing:listingRef,source:src,hp:f.hp.value};
+    if(body.phone.replace(/\D/g,'').length<8){m.hidden=false;m.className='msg err';m.textContent='اكتب رقم تليفون صح.';return;}
+    fetch(ENQ,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body)})
+      .then(function(r){return r.json().then(function(j){return {ok:r.ok&&j.ok!==false,j:j}})})
+      .then(function(res){
+        m.hidden=false;
+        if(res.ok){m.className='msg ok';m.textContent='وصلنا طلبك، هنكلمك على الرقم اللي كتبته.';f.reset();$('#listing-ref').value='';}
+        else {m.className='msg err';m.textContent=(res.j&&res.j.error)||'حصلت مشكلة، جرّب تاني.';}
+      })
+      .catch(function(){m.hidden=false;m.className='msg err';m.textContent='مش قادرين نبعت دلوقتي. جرّب تاني أو اتصل بينا.';});
+  });
+})();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('./sw.js').catch(function(){});
+  });
+}
+</script>
+</body>
+</html>

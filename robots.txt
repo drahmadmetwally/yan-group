@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /listings.html
+Disallow: /offline.html
+
+Sitemap: https://yan-group.vercel.app/sitemap.xml
